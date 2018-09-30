@@ -1,0 +1,2 @@
+- Sample Database 이용 가능 
+- `Assets/Vuforia/Databases/ForPrint/Emulator` 해당 경로에서 프린트
